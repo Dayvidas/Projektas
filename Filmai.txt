@@ -1,0 +1,15 @@
+1;Inception;2010;Sci-Fi;8.8
+2;Titanic;1997;Drama;7.9
+3;Avatar;2009;Sci-Fi;7.8
+4;The Dark Knight;2008;Action;9.0
+5;Interstellar;2014;Sci-Fi;8.6
+6;Gladiator;2000;Action;8.5
+7;Joker;2019;Drama;8.4
+8;Forrest Gump;1994;Drama;8.8
+9;The Matrix;1999;Sci-Fi;8.7
+10;Avengers;2012;Action;8.0
+11;Frozen;2013;Animation;7.5
+12;Shrek;2001;Animation;7.9
+13;Up;2009;Animation;8.2
+14;Cars;2006;Animation;7.1
+15;Batman Begins;2005;Action;8.2
